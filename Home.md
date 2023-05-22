@@ -9,11 +9,11 @@ Elastic Search, file beat, kibana
 
 recommended for elastic search is 'C series" instance type
 
-server1----------Beats-------shipsTo----Elastic-----visualize the data----kibana
-                                         ^
-server2----------Beats-------            |parse, filter & transform
-                            |---logstash-|
-server3----------Beats-------
+**server1----------Beats-------shipsTo----Elastic-----visualize the data----kibana**
+                                         **^**
+**server2----------Beats-------            |parse, filter & transform**
+                            **|---logstash-|**
+**server3----------Beats-------**
 
 
 **why do we use logs:**
