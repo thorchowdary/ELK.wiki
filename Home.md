@@ -9,14 +9,14 @@ Elastic Search, file beat, kibana
 
 recommended for elastic search is 'C series" instance type
 
-**server1----------Beats-------shipsTo----Elastic-----visualize the data----kibana**
-                                         **^**
-**server2----------Beats-------            |parse, filter & transform**
-                            **|---logstash-|**
-**server3----------Beats-------**
+`**server1----------Beats-------shipsTo----Elastic-----visualize the data----kibana**`
+                                         `**^**`
+`**server2----------Beats-------            |parse, filter & transform**`
+                            `**|---logstash-|**`
+`**server3----------Beats-------**`
 
 
-**why do we use logs:**
+**Why do we use logs:**
 **-------------------**
 to reduce the time
 suppose we have 100 ec2s and we get some issues we don't know which one is giving the issue, we can't login each ec2 and check it consumes a lot of time so, in order to overcome that we use logging 
